@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <title>Hungry Blade</title>
-  <script type="module" crossorigin src="./assets/index-YYaaChRL.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Mt3VC55u.css">
+  <script type="module" crossorigin src="./assets/index-BHlCfl6I.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DX7MHmaf.css">
 </head>
 <body>
 <canvas id="world"></canvas>
@@ -13,7 +13,8 @@
 <div id="game" hidden>
   <header><button id="menu-btn" class="btn"></button><span id="label"></span></header>
   <div id="stage"></div>
-  <div id="actions"><button id="undo" class="btn"></button><button id="restart" class="btn"></button></div>
+  <div id="toast" role="status" hidden></div>
+  <div id="actions"><button id="hint" class="btn"></button><button id="undo" class="btn"></button><button id="restart" class="btn"></button></div>
   <div id="pad">
     <button class="btn" data-dir="U"></button><button class="btn" data-dir="L"></button>
     <button class="btn" data-dir="R"></button><button class="btn" data-dir="D"></button>
@@ -21,10 +22,16 @@
 </div>
 <section id="title" class="screen" hidden><h1></h1><p></p><button class="big"></button></section>
 <section id="menu" class="screen dim" role="dialog" aria-modal="true" hidden>
-  <div class="panel"><button id="menu-close" class="btn"></button><h2></h2><div id="levels"></div></div>
+  <div class="panel"><button id="menu-close" class="btn close"></button><h2></h2><div id="wallet"><span id="star-total"></span><button id="shop-btn"></button></div><div id="levels"></div></div>
 </section>
 <section id="win" class="screen" role="dialog" aria-modal="true" hidden>
-  <div class="panel"><h2></h2><p></p><button class="big"></button></div>
+  <div class="panel"><h2></h2><div class="stars" role="img"></div><p></p><p id="gain"></p><button class="big"></button></div>
+</section>
+<section id="shop" class="screen dim" role="dialog" aria-modal="true" hidden>
+  <div class="panel"><button id="shop-close" class="btn close"></button><h2></h2><p id="purse"></p><div id="skins"></div></div>
+</section>
+<section id="ad" class="screen dim" role="dialog" aria-modal="true" hidden>
+  <div class="panel"><h2></h2><p role="status"></p><button class="big"></button><button id="ad-close" class="plain"></button></div>
 </section>
 </body>
 </html>
