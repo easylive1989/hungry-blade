@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Hungry Blade</title>
+  <script type="module" crossorigin src="./assets/index-D05NBW9i.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Mt3VC55u.css">
+</head>
+<body>
+<canvas id="world"></canvas>
+<div id="loading" class="screen" role="status" aria-label="Loading"><i></i></div>
+<div id="game" hidden>
+  <header><button id="menu-btn" class="btn"></button><span id="label"></span></header>
+  <div id="stage"></div>
+  <div id="actions"><button id="undo" class="btn"></button><button id="restart" class="btn"></button></div>
+  <div id="pad">
+    <button class="btn" data-dir="U"></button><button class="btn" data-dir="L"></button>
+    <button class="btn" data-dir="R"></button><button class="btn" data-dir="D"></button>
+  </div>
+</div>
+<section id="title" class="screen" hidden><h1></h1><p></p><button class="big"></button></section>
+<section id="menu" class="screen dim" role="dialog" aria-modal="true" hidden>
+  <div class="panel"><button id="menu-close" class="btn"></button><h2></h2><div id="levels"></div></div>
+</section>
+<section id="win" class="screen" role="dialog" aria-modal="true" hidden>
+  <div class="panel"><h2></h2><p></p><button class="big"></button></div>
+</section>
+</body>
+</html>
